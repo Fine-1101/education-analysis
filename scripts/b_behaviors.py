@@ -8,6 +8,12 @@ for sub in ("audit", "intermediate", "tables", "figures"):
     (OUT / sub).mkdir(parents=True, exist_ok=True)
 
 records = pd.read_csv(INPUT, dtype="string")
+students = pd.read_csv(PROJECT_DIR / "data/raw/chinavis2024_education/Data_StudentInfo.csv",
+                       dtype="string")
+unmatched = ~records["student_ID"].isin(students["student_ID"])
+records.loc[unmatched].to_csv(OUT / "audit/unmatched_student_records.csv",
+                            index=False, encoding="utf-8-sig")
+records = records.loc[~unmatched].copy()
 print("行数、列数：", records.shape)
 print("字段：", records.columns.tolist())
 print(records.head().to_string(index=False))
@@ -37,7 +43,7 @@ out_of_range = int((~records["dt_bj"].between(
     pd.Timestamp("2023-08-01", tz="Asia/Shanghai"),
     pd.Timestamp("2024-02-01", tz="Asia/Shanghai"))).sum())
 checks = pd.DataFrame([
-    {"检查项": "总记录数", "规则": "输入去重日志全部行", "命中数": total, "处理方式": "统计基数"},
+    {"检查项": "总记录数", "规则": "去重且匹配学生表的日志", "命中数": total, "处理方式": "统计基数"},
     {"检查项": "time 无法转数字", "规则": "to_numeric 后为 NaN", "命中数": na_time, "处理方式": "标记，不参与时间分析"},
     {"检查项": "time 含小数秒", "规则": "value % 1 != 0", "命中数": non_int, "处理方式": "保留，按秒取整展示"},
     {"检查项": "time <= 0", "规则": "非正时间戳", "命中数": le_zero, "处理方式": "标记为异常"},
@@ -46,11 +52,14 @@ checks = pd.DataFrame([
 checks.to_csv(OUT / "audit/time_quality_check.csv", index=False, encoding="utf-8-sig")
 
 # 3. 异常时间单独导出（不删除）
-invalid = records[records["time_numeric"].isna() | (records["time_numeric"] <= 0)]
+valid_time = (records["time_numeric"].gt(0) & records["dt_bj"].between(
+    pd.Timestamp("2023-08-01", tz="Asia/Shanghai"),
+    pd.Timestamp("2024-02-01", tz="Asia/Shanghai"))).fillna(False)
+invalid = records.loc[~valid_time]
 invalid.to_csv(OUT / "audit/time_invalid_records.csv", index=False, encoding="utf-8-sig")
 
 # 4. 有效提交（时间分析用）
-valid = records[records["time_numeric"].notna() & (records["time_numeric"] > 0)].copy()
+valid = records.loc[valid_time].copy()
 valid.to_csv(OUT / "intermediate/records_with_time_features.csv", index=False, encoding="utf-8-sig")
 
 # 5. 时间范围与单位说明
@@ -88,13 +97,25 @@ student_summary.to_csv(OUT / "tables/student_behavior_summary.csv",
                        index=False, encoding="utf-8-sig")
 
 # 单题尝试次数：按“学生+题目”组合统计，真实重试不删除
-attempt = valid.groupby(["student_ID", "title_ID"]).agg(
+attempt = valid.sort_values("time_numeric", kind="stable").groupby(["student_ID", "title_ID"]).agg(
     attempt_count=("title_ID", "size"),
     first_time=("dt_bj", "min"),
     last_time=("dt_bj", "max"),
     final_state=("state", "last"),
 ).reset_index()
 attempt["is_retry"] = attempt["attempt_count"] > 1
+# 同一最晚时刻出现不同状态时无法判定先后，不任意选择文件中的最后一条。
+keys = ["student_ID", "title_ID"]
+latest = valid.loc[valid["time_numeric"].eq(
+    valid.groupby(keys)["time_numeric"].transform("max"))]
+conflicts = latest.groupby(keys)["state"].nunique(dropna=False).gt(1)
+ambiguous_keys = conflicts[conflicts].reset_index()[keys]
+latest.merge(ambiguous_keys, on=keys).to_csv(
+    OUT / "audit/ambiguous_final_states.csv", index=False, encoding="utf-8-sig")
+attempt = attempt.merge(ambiguous_keys.assign(ambiguous_final_state=True),
+                        on=keys, how="left")
+attempt["ambiguous_final_state"] = attempt["ambiguous_final_state"].eq(True)
+attempt.loc[attempt["ambiguous_final_state"], "final_state"] = pd.NA
 attempt.to_csv(OUT / "tables/question_attempt_summary.csv",
                index=False, encoding="utf-8-sig")
 

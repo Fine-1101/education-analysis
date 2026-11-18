@@ -306,7 +306,9 @@ first = ordered.groupby(keys, sort=False).head(1)[BASE_COLUMNS].rename(
     columns={"state": "first_state", "earned_score": "first_score",
              "time_numeric": "first_time", "time_cst": "first_time_cst",
              "method": "first_method"})
-final = ordered.groupby(keys, sort=False).tail(1)[BASE_COLUMNS].rename(
+# 同一时刻已按分数降序排列，先保留最高分，再取最后一个时刻。
+final = ordered.drop_duplicates([*keys, "time_numeric"]).groupby(
+    keys, sort=False).tail(1)[BASE_COLUMNS].rename(
     columns={"state": "final_state", "earned_score": "final_score",
              "time_numeric": "final_time", "time_cst": "final_time_cst",
              "method": "final_method"})

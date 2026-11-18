@@ -3,3 +3,6 @@
 
 # Local Python virtual environment.
 /.venv/
+
+# Local IDE settings (not shared between member branches).
+/.idea/

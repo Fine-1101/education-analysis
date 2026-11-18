@@ -68,23 +68,23 @@ FIELD_MEANINGS = {
     ("Data_SubmitRecord", "state"): "作答状态",
     ("Data_SubmitRecord", "score"): "本题得分",
     ("Data_SubmitRecord", "title_ID"): "题目编号",
-    ("Data_SubmitRecord", "method"): "解题方法编码",
-    ("Data_SubmitRecord", "memory"): "内存占用（单位未说明）",
-    ("Data_SubmitRecord", "timeconsume"): "耗时（单位未说明，含 '--'）",
+    ("Data_SubmitRecord", "method"): "编程语言编码",
+    ("Data_SubmitRecord", "memory"): "内存占用（KB，见 data/docs/first_dataDes.docx）",
+    ("Data_SubmitRecord", "timeconsume"): "程序运行耗时（毫秒，含 '--'）",
     ("Data_SubmitRecord", "student_ID"): "学生编号",
     ("Data_SubmitRecord", "source_file"): "来源文件名（程序附加）",
 }
 
 FIELD_NOTES = {
     ("Data_StudentInfo", "index"): "不作为关联键",
-    ("Data_StudentInfo", "student_ID"): "学生表内唯一，20 位小写十六进制",
+    ("Data_StudentInfo", "student_ID"): "学生表内唯一的匿名字符串编号",
     ("Data_TitleInfo", "title_ID"): "一题可对应多个知识点，故不唯一",
     ("Data_TitleInfo", "score"): "经比对，等于该题观察到的最大得分，按满分处理",
     ("Data_TitleInfo", "knowledge"): "8 个取值，均为 5 位随机码，无名称映射",
     ("Data_TitleInfo", "sub_knowledge"): "15 个取值，均以 <knowledge>_ 开头",
     ("Data_SubmitRecord", "index"): "每个文件从 0 开始，跨文件重复，不能作唯一提交 ID",
     ("Data_SubmitRecord", "class"): "正常为 Class1-Class15，另有 6 条字面值 class",
-    ("Data_SubmitRecord", "time"): "整数秒级时间戳；数据未附说明，单位按数值范围推断",
+    ("Data_SubmitRecord", "time"): "秒级时间戳；见 data/docs/first_dataDes.docx",
     ("Data_SubmitRecord", "state"): "12 个正常取值 + 6 条 U+FFFD 乱码（源文件损坏）",
     ("Data_SubmitRecord", "score"): "0 至该题满分；与 state 逻辑一致",
     ("Data_SubmitRecord", "memory"): "0-65536，知识点与掌握情况模块不使用",
@@ -2602,7 +2602,7 @@ def render_overall_flowchart(report_dir: Path) -> Path:
     fig.text(
         0.5,
         0.022,
-        "注：A、D 已接入现有脚本与输出；B、C 按分工计划预留，待其脚本与输出接入后更新。\n"
+        "注：A、B、C、D 已接入；B 读取 A 的去重日志，先运行 a_students.py，再运行 b_behaviors.py。\n"
         "全流程只读原始数据，各模块输出到独立目录，公共口径见 outputs/d_knowledge/report/全组指标字典.md。",
         ha="center",
         va="bottom",
