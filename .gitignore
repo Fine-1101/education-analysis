@@ -6,3 +6,5 @@
 
 # Local IDE settings (not shared between member branches).
 /.idea/
+/frontend/node_modules/
+/frontend/dist/

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "is_fixture": true,
+  "timezone": "Asia/Shanghai",
+  "students": [
+    {
+      "student_ID": "s01",
+      "class_name": "Class1",
+      "sex": "female",
+      "age": 20,
+      "major": "M1"
+    },
+    {
+      "student_ID": "s02",
+      "class_name": "Class1",
+      "sex": "male",
+      "age": 21,
+      "major": "M1"
+    },
+    {
+      "student_ID": "s03",
+      "class_name": "Class2",
+      "sex": "female",
+      "age": 22,
+      "major": "M2"
+    }
+  ],
+  "questions": [
+    {
+      "title_ID": "q01",
+      "full_score": 2
+    },
+    {
+      "title_ID": "q02",
+      "full_score": 1
+    }
+  ],
+  "knowledge": [
+    {
+      "knowledge_id": "k01",
+      "level": "main",
+      "parent_id": null
+    },
+    {
+      "knowledge_id": "k02",
+      "level": "main",
+      "parent_id": null
+    },
+    {
+      "knowledge_id": "sk01",
+      "level": "sub",
+      "parent_id": "k01"
+    },
+    {
+      "knowledge_id": "sk02",
+      "level": "sub",
+      "parent_id": "k02"
+    }
+  ],
+  "question_knowledge": [
+    {
+      "title_ID": "q01",
+      "knowledge_id": "k01"
+    },
+    {
+      "title_ID": "q01",
+      "knowledge_id": "k02"
+    },
+    {
+      "title_ID": "q02",
+      "knowledge_id": "k02"
+    },
+    {
+      "title_ID": "q01",
+      "knowledge_id": "sk01"
+    },
+    {
+      "title_ID": "q01",
+      "knowledge_id": "sk02"
+    },
+    {
+      "title_ID": "q02",
+      "knowledge_id": "sk02"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "fixture:1",
+      "student_ID": "s01",
+      "title_ID": "q01",
+      "class_name": "Class1",
+      "time": 1693526400,
+      "state": "Error1",
+      "score": 0,
+      "source_file": "fixture",
+      "source_row": 1
+    },
+    {
+      "event_id": "fixture:2",
+      "student_ID": "s01",
+      "title_ID": "q01",
+      "class_name": "Class1",
+      "time": 1693530000,
+      "state": "Partially_Correct",
+      "score": 1,
+      "source_file": "fixture",
+      "source_row": 2
+    },
+    {
+      "event_id": "fixture:3",
+      "student_ID": "s02",
+      "title_ID": "q02",
+      "class_name": "Class1",
+      "time": 1693533600,
+      "state": "Absolutely_Correct",
+      "score": 1,
+      "source_file": "fixture",
+      "source_row": 3
+    },
+    {
+      "event_id": "fixture:4",
+      "student_ID": "s01",
+      "title_ID": "q01",
+      "class_name": "Class1",
+      "time": 1693612800,
+      "state": "Absolutely_Correct",
+      "score": 2,
+      "source_file": "fixture",
+      "source_row": 4
+    }
+  ]
+}
