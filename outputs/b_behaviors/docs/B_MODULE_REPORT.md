@@ -1,4 +1,4 @@
-# B 模块报告：时间回放与提交轨迹（PLAN2 §4）
+﻿# B 模块报告：时间回放与提交轨迹（PLAN2 §4）
 
 > 署名：B 组员（姓名、学号待填写）　日期：2026-12-14　分支：`b-web`（基于 `main`）
 
@@ -12,7 +12,7 @@
 | 第一版按北京时间自然日回放，展示截至该日结束的累计结果 | 时间轴步长 = 北京时间自然日；截止 = 下一日 00:00:00 减 1；`events_daily.json` 日索引 |
 | 轨迹保留秒级时间，点击事件显示状态、得分、时间和来源 | `frontend/src/components/trajectory/SubmissionTrajectory.vue` |
 | 支持倒退回放，清除未来记录带来的结果 | `getEvents/getTrajectory` 按 `time <= cutoffTime` 截断；时间倒退后指标/轨迹实时重算 |
-| 汇总依赖与运行步骤，提供统一数据生成命令 | `scripts/build_web_data.py`；`docs/B_MODULE_GUIDE.md`、本报告 |
+| 汇总依赖与运行步骤，提供统一数据生成命令 | `scripts/build_web_data.py`；`outputs/b_behaviors/docs/B_MODULE_GUIDE.md`、本报告 |
 
 另外按 PLAN2 §7、§8 接入 A 的工作台：`frontend/src/App.vue`、`frontend/src/state.js` 中新增 `cutoffTime`、`playing`、`selectedEventId`、`trajectoryTarget` 与 `setCutoff/setPlaying/endTransient`。
 
@@ -87,7 +87,7 @@
 
 ## 7 复现步骤
 
-见 `docs/B_MODULE_GUIDE.md`。要点：`python scripts/build_web_data.py` → `cd frontend; npm install; npm run dev`；测试命令见 §5。
+见 `outputs/b_behaviors/docs/B_MODULE_GUIDE.md`。要点：`python scripts/build_web_data.py` → `cd frontend; npm install; npm run dev`；测试命令见 §5。
 
 ## 8 演示片段
 
