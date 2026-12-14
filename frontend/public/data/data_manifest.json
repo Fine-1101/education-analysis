@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "is_fixture": false,
-  "generated_at": "2026-12-14T12:29:40Z",
+  "generated_at": "2026-12-14T12:30:29Z",
   "generator": "scripts/build_web_data.py",
   "timezone": "Asia/Shanghai",
   "source_records": {
@@ -47,7 +47,7 @@
       "member": "B",
       "bytes": 2370,
       "records": null,
-      "sha256_head": "ed8927327f17f34e89b258acd2fcf9b7e916236812bf4d61da34953c786ce039"
+      "sha256_head": "23a5b68418472133928c777a52d3fc7d59fb70808e45690dd96841c1d0d46d19"
     },
     "events_daily.json": {
       "member": "B",
@@ -73,7 +73,7 @@
       "member": "B",
       "script": "export_b_web.py",
       "ok": true,
-      "message": "export_b_web.py 完成（2.6s）"
+      "message": "export_b_web.py 完成（2.7s）"
     }
   ],
   "checks": {
