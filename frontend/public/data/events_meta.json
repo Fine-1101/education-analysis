@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "is_fixture": false,
+  "generated_at": "2026-12-14T12:29:39Z",
+  "timezone": "Asia/Shanghai",
+  "generator": "scripts/export_b_web.py",
+  "source_records": {
+    "path": "outputs/a_students/records_deduplicated.csv",
+    "sha256": "f079c4f3963b297ee77c52fd5a1aefa88a5e8c22c63aa5fce827ce3ec580fcbc",
+    "rows": 231812,
+    "student_info_rows": 1364
+  },
+  "range": {
+    "min_time": 1693471583,
+    "max_time": 1706158726,
+    "first_date": "2023-08-31",
+    "last_date": "2024-01-25",
+    "span_days": 148
+  },
+  "counts": {
+    "matched_student_records": 231811,
+    "excluded_unmatched_student": 1,
+    "matched_equals_a_metrics": true,
+    "unique_students": 1364,
+    "unique_titles": 38,
+    "student_question_pairs": 50482,
+    "unknown_state_records": 6,
+    "bad_integer_time": 0,
+    "title_not_in_titleinfo": 0,
+    "record_excluded_invalid_row": 0,
+    "excluded_duplicate_event_id": 0
+  },
+  "stats": {
+    "input_rows": 231812,
+    "excluded_unmatched_student": 1,
+    "excluded_invalid": 0,
+    "unknown_state": 6,
+    "excluded_duplicates": 0
+  },
+  "state_counts": {
+    "Absolutely_Correct": 57971,
+    "Error1": 51509,
+    "Absolutely_Error": 46314,
+    "Partially_Correct": 39782,
+    "Error2": 18692,
+    "Error3": 7146,
+    "Error4": 5958,
+    "Error5": 2602,
+    "Error6": 1142,
+    "Error7": 361,
+    "Error8": 327,
+    "未知状态": 6,
+    "Error9": 1
+  },
+  "class_counts": {
+    "Class1": 19463,
+    "Class2": 13787,
+    "Class3": 16659,
+    "Class4": 14214,
+    "Class5": 14001,
+    "Class6": 20163,
+    "Class7": 17215,
+    "Class8": 19647,
+    "Class9": 14099,
+    "Class10": 13356,
+    "Class11": 14872,
+    "Class12": 13920,
+    "Class13": 16046,
+    "Class14": 12038,
+    "Class15": 12331
+  },
+  "json_keys": {
+    "events": [
+      "event_id",
+      "student_ID",
+      "title_ID",
+      "class_name",
+      "time",
+      "state",
+      "score",
+      "source_file",
+      "source_row",
+      "seq",
+      "is_unknown_state?"
+    ],
+    "note": "event_id 为来源文件名+数据行序号（1起），仅用于网页追溯，不是原系统唯一提交ID。"
+  },
+  "unknown_state_marker": "is_unknown_state=true 表示 state 不属于官方12种状态；B保留该行为事件，C按有效状态另行筛选。"
+}

@@ -8,3 +8,11 @@
 /.idea/
 /frontend/node_modules/
 /frontend/dist/
+
+# B module: local logs / temp
+/vite-dev.log
+/vite-dev.err.log
+/b_smoke.png
+/tests_b/__pycache__/
+/frontend/tests/__pycache__/
+

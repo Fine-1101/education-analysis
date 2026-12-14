@@ -1,0 +1,2 @@
+﻿event_id,source_file,source_row,index,student_ID,class_name,title_ID,reason
+A.csv:2,A.csv,2,1,ghost,Class1,q01,student_ID not in Data_StudentInfo.csv

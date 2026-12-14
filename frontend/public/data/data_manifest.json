@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "is_fixture": false,
+  "generated_at": "2026-12-14T12:29:40Z",
+  "generator": "scripts/build_web_data.py",
+  "timezone": "Asia/Shanghai",
+  "source_records": {
+    "path": "outputs/a_students/records_deduplicated.csv",
+    "sha256": "f079c4f3963b297ee77c52fd5a1aefa88a5e8c22c63aa5fce827ce3ec580fcbc",
+    "rows": 231812,
+    "student_info_rows": 1364
+  },
+  "b_event_summary": {
+    "matched_student_records": 231811,
+    "excluded_unmatched_student": 1,
+    "matched_equals_a_metrics": true,
+    "unique_students": 1364,
+    "unique_titles": 38,
+    "student_question_pairs": 50482,
+    "unknown_state_records": 6,
+    "bad_integer_time": 0,
+    "title_not_in_titleinfo": 0,
+    "record_excluded_invalid_row": 0,
+    "excluded_duplicate_event_id": 0
+  },
+  "b_event_range": {
+    "min_time": 1693471583,
+    "max_time": 1706158726,
+    "first_date": "2023-08-31",
+    "last_date": "2024-01-25",
+    "span_days": 148
+  },
+  "files": {
+    "a_students.json": {
+      "member": "A",
+      "bytes": 266244,
+      "records": 1364,
+      "sha256_head": "3c37c2c46974267b3c90f02931d98d537dbac0ac1b325d627eb6faf10c6e964d"
+    },
+    "events.json": {
+      "member": "B",
+      "bytes": 62366457,
+      "records": 231811,
+      "sha256_head": "7cc90f2cfca9bb722cb6d886b76b426202e13083b6720ed37ea53eb475fd7737"
+    },
+    "events_meta.json": {
+      "member": "B",
+      "bytes": 2370,
+      "records": null,
+      "sha256_head": "ed8927327f17f34e89b258acd2fcf9b7e916236812bf4d61da34953c786ce039"
+    },
+    "events_daily.json": {
+      "member": "B",
+      "bytes": 27603,
+      "records": null,
+      "sha256_head": "cb99c5094efae2f00768a0ddf3af4c1e1dbb1564bbe3c0b6ed7bc3ed220faaaa"
+    },
+    "c_questions.json": {
+      "member": "C",
+      "missing": true
+    },
+    "question_knowledge.json": {
+      "member": "C",
+      "missing": true
+    },
+    "d_knowledge.json": {
+      "member": "D",
+      "missing": true
+    }
+  },
+  "exports": [
+    {
+      "member": "B",
+      "script": "export_b_web.py",
+      "ok": true,
+      "message": "export_b_web.py 完成（2.6s）"
+    }
+  ],
+  "checks": {
+    "a_records_exists": true,
+    "fixture_in_public_data": false,
+    "fixture_note": "测试样例只允许位于 data/fixtures/，不得混入正式输出。"
+  }
+}
