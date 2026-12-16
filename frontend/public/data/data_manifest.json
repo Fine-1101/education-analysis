@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "is_fixture": false,
-  "generated_at": "2026-12-14T12:30:29Z",
+  "generated_at": "2026-12-16T07:09:10Z",
   "generator": "scripts/build_web_data.py",
   "timezone": "Asia/Shanghai",
   "source_records": {
@@ -47,7 +47,7 @@
       "member": "B",
       "bytes": 2370,
       "records": null,
-      "sha256_head": "23a5b68418472133928c777a52d3fc7d59fb70808e45690dd96841c1d0d46d19"
+      "sha256_head": "9584fd41b60ced67128d7d8807e1589f25462762c0a6efd630ddb10d4bb0f2a0"
     },
     "events_daily.json": {
       "member": "B",
@@ -57,11 +57,15 @@
     },
     "c_questions.json": {
       "member": "C",
-      "missing": true
+      "bytes": 19783,
+      "records": 38,
+      "sha256_head": "e4607460d2b650c77589e6e47a7e8e02469883384937c9c991eabb135a291196"
     },
     "question_knowledge.json": {
       "member": "C",
-      "missing": true
+      "bytes": 9224,
+      "records": null,
+      "sha256_head": "f480ab39cc65cf8fcdbc83dac734859f239a6f3241b8d8b605ebcb5393cab76e"
     },
     "d_knowledge.json": {
       "member": "D",
@@ -70,10 +74,28 @@
   },
   "exports": [
     {
+      "member": "A",
+      "script": "export_a_web.py",
+      "ok": true,
+      "message": "export_a_web.py 完成（0.1s）"
+    },
+    {
+      "member": "C",
+      "script": "export_c_web.py",
+      "ok": true,
+      "message": "export_c_web.py 完成（0.1s）"
+    },
+    {
+      "member": "D",
+      "script": "export_d_web.py",
+      "ok": false,
+      "message": "脚本不存在：export_d_web.py（跳过，由对应成员另行提供）"
+    },
+    {
       "member": "B",
       "script": "export_b_web.py",
       "ok": true,
-      "message": "export_b_web.py 完成（2.7s）"
+      "message": "export_b_web.py 完成（3.2s）"
     }
   ],
   "checks": {

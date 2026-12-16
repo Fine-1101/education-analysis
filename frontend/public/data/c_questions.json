@@ -1,0 +1,865 @@
+{
+  "schema_version": "1.0",
+  "is_fixture": false,
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-16T07:09:06Z",
+  "generator": "scripts/export_c_web.py",
+  "source": {
+    "full_score_table": "outputs/c_questions/intermediate/每题唯一分值表.csv",
+    "knowledge_relation_table": "outputs/c_questions/intermediate/题目知识点关系表.csv",
+    "candidate_table": "outputs/c_questions/tables/候选异常题清单.csv",
+    "metrics_audit": "outputs/c_questions/audit/question_analysis_metrics.json",
+    "note": "静态导出；动态指标由前端按 Scope 与截止时刻计算，不以全周期汇总替代。"
+  },
+  "counts": {
+    "questions": 38,
+    "main_relations": 43,
+    "sub_relations": 44,
+    "relations": 87,
+    "review_candidates": 8
+  },
+  "full_period_reference": {
+    "raw_records": 232818,
+    "records_after_all_filters": 231805,
+    "duplicates_removed": 1006,
+    "unknown_state_records": 6,
+    "class_repaired_records": 6,
+    "unmatched_student_records": 1,
+    "invalid_score_records": 0,
+    "timestamp_tie_pairs": 91,
+    "unique_questions": 38,
+    "questions_with_multiple_knowledge": 6,
+    "student_question_pairs": 50482,
+    "students_in_pairs": 1364,
+    "overall_first_accuracy": 0.3715581791529654,
+    "overall_final_accuracy": 0.738223525216909,
+    "overall_final_score_rate": 0.7638976929070428,
+    "retry_resolved_share": 0.42157600728972705,
+    "mean_attempts_per_pair": 4.591834713363179,
+    "median_attempts_per_pair": 3.0,
+    "max_attempts_per_pair": 152,
+    "time_min_cst": "2023-08-31 16:46:23",
+    "time_max_cst": "2024-01-25 12:58:46",
+    "candidate_questions": 8
+  },
+  "questions": [
+    {
+      "title_ID": "Question_3MwAFlmNO8EKrpY5zjUd",
+      "short_id": "Q01",
+      "full_score": 2,
+      "main_knowledge_ids": [
+        "t5V9e"
+      ],
+      "sub_knowledge_ids": [
+        "t5V9e_e1k6cixp"
+      ],
+      "knowledge_ids": [
+        "t5V9e",
+        "t5V9e_e1k6cixp"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 4,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高",
+          "得分率明显高于正确率"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_3oPyUzDmQtcMfLpGZ0jW",
+      "short_id": "Q02",
+      "full_score": 2,
+      "main_knowledge_ids": [
+        "t5V9e"
+      ],
+      "sub_knowledge_ids": [
+        "t5V9e_e1k6cixp"
+      ],
+      "knowledge_ids": [
+        "t5V9e",
+        "t5V9e_e1k6cixp"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 4,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高",
+          "存在极端重试个例"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_4nHcauCQ0Y6Pm8DgKlLo",
+      "short_id": "Q03",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_5fgqjSBwTPG7KUV3it6O",
+      "short_id": "Q04",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "g7R2j"
+      ],
+      "sub_knowledge_ids": [
+        "g7R2j_e0v1yls8"
+      ],
+      "knowledge_ids": [
+        "g7R2j",
+        "g7R2j_e0v1yls8"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 4,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高",
+          "得分率明显高于正确率"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_62XbhBvJ8NUSnApgDL94",
+      "short_id": "Q05",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_6RQj2gF3OeK5AmDvThUV",
+      "short_id": "Q06",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_7NJzCXUPcvQF4Mkfh9Wr",
+      "short_id": "Q07",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_v3d9is1x"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_v3d9is1x"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_Az73sM0rHfWVKuc4X2kL",
+      "short_id": "Q08",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_p8g6dgtv"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_p8g6dgtv"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_BW0ItEaymH3TkD6S15JF",
+      "short_id": "Q09",
+      "full_score": 1,
+      "main_knowledge_ids": [
+        "r8S3g"
+      ],
+      "sub_knowledge_ids": [
+        "r8S3g_n0m9rsw4"
+      ],
+      "knowledge_ids": [
+        "r8S3g",
+        "r8S3g_n0m9rsw4"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 3,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_EhVPdmlB31M8WKGqL0wc",
+      "short_id": "Q10",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_e2j7p95s"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_e2j7p95s"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_Ej5mBw9rsOUKkFycGvz2",
+      "short_id": "Q11",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_FNg8X9v5zcbB1tQrxHR3",
+      "short_id": "Q12",
+      "full_score": 4,
+      "main_knowledge_ids": [
+        "b3C9s"
+      ],
+      "sub_knowledge_ids": [
+        "b3C9s_j0v1yls8"
+      ],
+      "knowledge_ids": [
+        "b3C9s",
+        "b3C9s_j0v1yls8"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_Jr4Wz5jLqmN01KUwHa7g",
+      "short_id": "Q13",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_t0v5ts9h"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_t0v5ts9h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_Mh4CZIsrEfxkP1wXtOYV",
+      "short_id": "Q14",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_NixCn84GdK2tySa5rB1V",
+      "short_id": "Q15",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_Ou3f2Wt9BqExm5DpN7Zk",
+      "short_id": "Q16",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_p8g6dgtv"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_p8g6dgtv"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_QRm48lXxzdP7Tn1WgNOf",
+      "short_id": "Q17",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v",
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l",
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l",
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_TmKaGvfNoXYq4FZ2JrBu",
+      "short_id": "Q18",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_UXqN1F7G3Sbldz02vZne",
+      "short_id": "Q19",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_VgKw8PjY1FR6cm2QI9XW",
+      "short_id": "Q20",
+      "full_score": 1,
+      "main_knowledge_ids": [
+        "r8S3g"
+      ],
+      "sub_knowledge_ids": [
+        "r8S3g_l0p5viby"
+      ],
+      "knowledge_ids": [
+        "r8S3g",
+        "r8S3g_l0p5viby"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_X3wF8QlTyi4mZkDp9Kae",
+      "short_id": "Q21",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "g7R2j"
+      ],
+      "sub_knowledge_ids": [
+        "g7R2j_e0v1yls8"
+      ],
+      "knowledge_ids": [
+        "g7R2j",
+        "g7R2j_e0v1yls8"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_YWXHr4G6Cl7bEm9iF2kQ",
+      "short_id": "Q22",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "g7R2j"
+      ],
+      "sub_knowledge_ids": [
+        "g7R2j_j1g8gd3v"
+      ],
+      "knowledge_ids": [
+        "g7R2j",
+        "g7R2j_j1g8gd3v"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_ZTbD7mxr2OUp8Fz6iNjy",
+      "short_id": "Q23",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_v3d9is1x"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_v3d9is1x"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_bumGRTJ0c8p4v5D6eHZa",
+      "short_id": "Q24",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "b3C9s"
+      ],
+      "sub_knowledge_ids": [
+        "b3C9s_l4z6od7y"
+      ],
+      "knowledge_ids": [
+        "b3C9s",
+        "b3C9s_l4z6od7y"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_fZrP3FJ4ebUogW9V7taS",
+      "short_id": "Q25",
+      "full_score": 1,
+      "main_knowledge_ids": [
+        "r8S3g"
+      ],
+      "sub_knowledge_ids": [
+        "r8S3g_n0m9rsw4"
+      ],
+      "knowledge_ids": [
+        "r8S3g",
+        "r8S3g_n0m9rsw4"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 3,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_h7pXNg80nJbw1C4kAPRm",
+      "short_id": "Q26",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_hZ5wXofebmTlzKB1jNcP",
+      "short_id": "Q27",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "b3C9s"
+      ],
+      "sub_knowledge_ids": [
+        "b3C9s_l4z6od7y"
+      ],
+      "knowledge_ids": [
+        "b3C9s",
+        "b3C9s_l4z6od7y"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_lU2wvHSZq7m43xiVroBc",
+      "short_id": "Q28",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "k4W1c",
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "k4W1c_h5r6nux7",
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "k4W1c",
+        "k4W1c_h5r6nux7",
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_n2BTxIGw1Mc3Zo6RLdUe",
+      "short_id": "Q29",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 3,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_oCjnFLbIs4Uxwek9rBpu",
+      "short_id": "Q30",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "g7R2j",
+        "m3D1v"
+      ],
+      "sub_knowledge_ids": [
+        "g7R2j_e0v1yls8",
+        "m3D1v_r1d7fr3l"
+      ],
+      "knowledge_ids": [
+        "g7R2j",
+        "g7R2j_e0v1yls8",
+        "m3D1v",
+        "m3D1v_r1d7fr3l"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_pVKXjZn0BkSwYcsa7C31",
+      "short_id": "Q31",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "m3D1v",
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "m3D1v_r1d7fr3l",
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "m3D1v",
+        "m3D1v_r1d7fr3l",
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 3,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_q7OpB2zCMmW9wS8uNt3H",
+      "short_id": "Q32",
+      "full_score": 1,
+      "main_knowledge_ids": [
+        "r8S3g"
+      ],
+      "sub_knowledge_ids": [
+        "r8S3g_l0p5viby",
+        "r8S3g_n0m9rsw4"
+      ],
+      "knowledge_ids": [
+        "r8S3g",
+        "r8S3g_l0p5viby",
+        "r8S3g_n0m9rsw4"
+      ],
+      "candidate_review": {
+        "flagged": true,
+        "hit_count": 4,
+        "criteria": [
+          "低最终正确率",
+          "低首次正确率",
+          "重试次数偏高",
+          "存在极端重试个例"
+        ]
+      }
+    },
+    {
+      "title_ID": "Question_rvB9mVE6Kbd8jAY4NwPx",
+      "short_id": "Q33",
+      "full_score": 1,
+      "main_knowledge_ids": [
+        "r8S3g"
+      ],
+      "sub_knowledge_ids": [
+        "r8S3g_n0m9rsw4"
+      ],
+      "knowledge_ids": [
+        "r8S3g",
+        "r8S3g_n0m9rsw4"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_s6VmP1G4UbEQWRYHK9Fd",
+      "short_id": "Q34",
+      "full_score": 2,
+      "main_knowledge_ids": [
+        "t5V9e"
+      ],
+      "sub_knowledge_ids": [
+        "t5V9e_e1k6cixp"
+      ],
+      "knowledge_ids": [
+        "t5V9e",
+        "t5V9e_e1k6cixp"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_tgOjrpZLw4RdVzQx85h6",
+      "short_id": "Q35",
+      "full_score": 2,
+      "main_knowledge_ids": [
+        "t5V9e"
+      ],
+      "sub_knowledge_ids": [
+        "t5V9e_e1k6cixp"
+      ],
+      "knowledge_ids": [
+        "t5V9e",
+        "t5V9e_e1k6cixp"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_x2Fy7rZ3SwYl9jMQkpOD",
+      "short_id": "Q36",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "s8Y2f",
+        "y9W5d"
+      ],
+      "sub_knowledge_ids": [
+        "s8Y2f_v4x8by9j",
+        "y9W5d_c0w4mj5h"
+      ],
+      "knowledge_ids": [
+        "s8Y2f",
+        "s8Y2f_v4x8by9j",
+        "y9W5d",
+        "y9W5d_c0w4mj5h"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_x2L7AqbMuTjCwPFy6vNr",
+      "short_id": "Q37",
+      "full_score": 2,
+      "main_knowledge_ids": [
+        "t5V9e"
+      ],
+      "sub_knowledge_ids": [
+        "t5V9e_e1k6cixp"
+      ],
+      "knowledge_ids": [
+        "t5V9e",
+        "t5V9e_e1k6cixp"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    },
+    {
+      "title_ID": "Question_xqlJkmRaP0otZcX4fK3W",
+      "short_id": "Q38",
+      "full_score": 3,
+      "main_knowledge_ids": [
+        "g7R2j"
+      ],
+      "sub_knowledge_ids": [
+        "g7R2j_e0v1yls8"
+      ],
+      "knowledge_ids": [
+        "g7R2j",
+        "g7R2j_e0v1yls8"
+      ],
+      "candidate_review": {
+        "flagged": false,
+        "hit_count": 0,
+        "criteria": []
+      }
+    }
+  ]
+}
